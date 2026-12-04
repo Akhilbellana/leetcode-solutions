@@ -61,14 +61,14 @@ Therefore, no valid index exists, so the answer is -1.
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 81.30%)  
-**Memory:** 43.1 MB (beats 39.40%)  
-**Submitted:** 2026-12-04T04:34:38.359Z  
+**Memory:** 43 MB (beats 49.50%)  
+**Submitted:** 2026-12-04T04:36:18.291Z  
 
 ```java
 class Solution {
     public int firstMatchingIndex(String s) {
         int found=-1;
-        for(int i=0;i<s.length();i++){
+        for(int i=0;i<=s.length()/2;i++){
             if(s.charAt(i)==s.charAt(s.length()-i-1)){
                 found=i;
                 break;
