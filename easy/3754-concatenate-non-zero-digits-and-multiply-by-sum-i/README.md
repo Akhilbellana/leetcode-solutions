@@ -48,30 +48,22 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 8 ms (beats 5.21%)  
-**Memory:** 42.5 MB (beats 13.34%)  
-**Submitted:** 2026-12-07T06:30:59.614Z  
+**Runtime:** 2 ms (beats 65.42%)  
+**Memory:** 41.8 MB (beats 96.26%)  
+**Submitted:** 2026-12-07T06:36:34.082Z  
 
 ```java
 class Solution {
     public long sumAndMultiply(int n) {
+        String s=String.valueOf(n);
         int sum = 0;
-        int num = n;
-        while (num > 0) {
-            sum += num % 10;
-            num /= 10;
-        }
-        String s = "";
-        StringBuilder sb = new StringBuilder(String.valueOf(n));
-        for (int i = 0; i < sb.length(); i++) {
-            if (sb.charAt(i) != '0') {
-                s += sb.charAt(i);
+        long x = 0;
+        for(int i=0;i<s.length();i++){
+            sum+=s.charAt(i)-'0';
+            if((s.charAt(i)-'0')!=0){
+                x=x*10+s.charAt(i)-'0';
             }
         }
-        if (s.isEmpty()) {
-            return 0;
-        }
-        Long x = Long.parseLong(s);
         return x * sum;
 
     }
