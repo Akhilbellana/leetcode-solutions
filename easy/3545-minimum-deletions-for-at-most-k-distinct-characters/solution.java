@@ -1,28 +1,20 @@
 class Solution {
     public int minDeletion(String s, int k) {
         int res = 0;
-        Map<Character, Integer> map = new HashMap<>();
+        int[] a = new int[26];
         for (char ch : s.toCharArray()) {
-            map.put(ch, map.getOrDefault(ch, 0) + 1);
+            a[ch - 'a']++;
         }
         ArrayList<Integer> list = new ArrayList<>();
-        for (int value : map.values()) {
-            list.add(value);
+        for (int i : a) {
+            list.add(i);
         }
         Collections.sort(list);
-        int distinct = map.size() - k;
-        if (distinct > 0) {
-            for (int x : list) {
-                res += x;
-                distinct--;
-                if (distinct == 0) {
-                    return res;
-                }
-            }
-        } else {
-            return 0;
+        int distinct = list.size() - k;
+        for (int i = 0; i < distinct; i++) {
+            res += list.get(i);
         }
-        return -1;
+        return res;
 
     }
 }
