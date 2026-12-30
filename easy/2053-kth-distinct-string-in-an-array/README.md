@@ -4,15 +4,19 @@
 
 ## Problem
 
-A distinct string is a string that is present only once in an array.
+A **distinct string** is a string that is present only **once** in an array.
 
-Given an array of strings arr, and an integer k, return the kth distinct string present in arr. If there are fewer than k distinct strings, return an empty string "".
+Given an array of strings `arr`, and an integer `k`, return *the *`kth`* **distinct string** present in *`arr`. If there are **fewer** than `k` distinct strings, return *an **empty string ***`""`.
 
-Note that the strings are considered in the order in which they appear in the array.
+Note that the strings are considered in the **order in which they appear** in the array.
 
  
-Example 1:
 
+Original
+Java
+**Example 1:**
+
+```
 Input: arr = ["d","b","c","b","c","a"], k = 2
 Output: "a"
 Explanation:
@@ -21,37 +25,42 @@ The only distinct strings in arr are "d" and "a".
 "a" appears 2nd, so it is the 2nd distinct string.
 Since k == 2, "a" is returned. 
 
+```
 
-Example 2:
+**Example 2:**
 
+```
 Input: arr = ["aaa","aa","a"], k = 1
 Output: "aaa"
 Explanation:
 All strings in arr are distinct, so the 1st string "aaa" is returned.
 
+```
 
-Example 3:
+**Example 3:**
 
+```
 Input: arr = ["a","b","a"], k = 3
 Output: ""
 Explanation:
 The only distinct string is "b". Since there are fewer than 3 distinct strings, we return an empty string "".
 
+```
 
  
-Constraints:
 
+**Constraints:**
 
-	1 <= k <= arr.length <= 1000
-	1 <= arr[i].length <= 5
-	arr[i] consists of lowercase English letters.
+- 1 <= k <= arr.length <= 1000
+- 1 <= arr[i].length <= 5
+- arr[i] consists of lowercase English letters.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 51.31%)  
-**Memory:** 46.3 MB (beats 46.69%)  
-**Submitted:** 2026-08-24T10:12:56.263Z  
+**Runtime:** 7 ms (beats 77.02%)  
+**Memory:** 45.6 MB (beats 70.78%)  
+**Submitted:** 2026-12-30T09:55:22.835Z  
 
 ```java
 class Solution {
